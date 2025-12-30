@@ -1,0 +1,30 @@
+# Model files (often >1GB)
+model/
+*.bin
+*.safetensors
+*.pt
+
+# Vector stores
+interjob_brain_full/
+*.faiss
+*.pkl
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

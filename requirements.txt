@@ -1,0 +1,15 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.0
+
+# Core model stack
+torch==2.3.0
+transformers==4.44.0
+
+# LangChain + vector store
+langchain==0.2.14
+langchain-huggingface==0.0.3
+langchain-community==0.2.10
+faiss-cpu==1.8.0
+
+# Utilities
+colorama==0.4.6
